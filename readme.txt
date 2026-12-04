@@ -1,7 +1,7 @@
 === Predictive Search for WooCommerce ===
 
 Contributors: a3rev, nguyencongtuan
-Tags: WooCommerce search, Predictive Search, WooCommerce, Predictive Search, Live Search, Elementor WooCommerce Search
+Tags: WooCommerce search, Predictive Search, WooCommerce, Live Search, Elementor WooCommerce Search
 Requires at least: 6.0
 Tested up to: 7.0
 Stable tag: 6.2.1
