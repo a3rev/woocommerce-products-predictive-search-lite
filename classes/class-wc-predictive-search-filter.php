@@ -28,7 +28,7 @@ class Hook_Filter
 	}
 
 	public static function a3_wp_admin() {
-		wp_enqueue_style( 'a3rev-wp-admin-style', WOOPS_CSS_URL . '/a3_wp_admin.css' );
+		wp_enqueue_style( 'a3rev-wp-admin-style', WOOPS_CSS_URL . '/a3_wp_admin.css', array(), WOOPS_VERSION );
 	}
 
 	public static function plugin_extra_links($links, $plugin_name) {
