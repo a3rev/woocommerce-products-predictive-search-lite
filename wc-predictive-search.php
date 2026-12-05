@@ -7,7 +7,7 @@ Version: 6.2.1
 Author: a3rev Software
 Author URI: https://www.a3rev.com/
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1.5
 Text Domain: woocommerce-predictive-search
 WC requires at least: 6.0.0
 WC tested up to: 10.6
