@@ -10,7 +10,7 @@ Requires at least: 6.0
 Tested up to: 7.1.5
 Text Domain: woocommerce-predictive-search
 WC requires at least: 6.0.0
-WC tested up to: 10.6
+WC tested up to: 11.3
 Domain Path: /languages
 License: GPLv2 or later
 
