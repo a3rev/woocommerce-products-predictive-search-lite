@@ -275,6 +275,10 @@ class Main
 					$product_description = Functions::woops_limit_words( strip_tags( Functions::strip_shortcodes( strip_shortcodes ( $post->post_content ) ) ), $text_lenght, '...' );
 					if ( trim( $product_description ) == '' ) $product_description = Functions::woops_limit_words( strip_tags( Functions::strip_shortcodes( strip_shortcodes( $post->post_excerpt ) ) ), $text_lenght, '...' );
 
+					if ( post_password_required( $post ) ) {
+						$product_description = '';
+					}
+
 					$availability      = $product->get_availability();
 					$availability_html = empty( $availability['availability'] ) ? '' : '<span class="stock ' . esc_attr( $availability['class'] ) . '">' . wp_kses_post( $availability['availability'] ) . '</span>';
 
@@ -345,6 +349,10 @@ class Main
 				$post_data = get_post( $item->post_id );
 				$item_description = Functions::woops_limit_words( strip_tags( Functions::strip_shortcodes( strip_shortcodes ( $post_data->post_content ) ) ), $text_lenght, '...' );
 				if ( trim( $item_description ) == '' ) $item_description = Functions::woops_limit_words( strip_tags( Functions::strip_shortcodes( strip_shortcodes( $post_data->post_excerpt ) ) ), $text_lenght, '...' );
+
+				if ( post_password_required( $post_data ) ) {
+					$item_description = '';
+				}
 
 				$item_data = array(
 					'title'       => $item->post_title,

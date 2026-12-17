@@ -7,7 +7,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 ?>
-<script type="text/template" id="wc_psearch_result_itemTpl">{{ if ( image_url != null && image_url != '' ) { }}<span class="rs_rs_avatar"><a href="{{= url }}" aria-label="{{= title }}"><img src="{{= image_url }}" /></a></span>{{ } }}
+<script type="text/template" id="wc_psearch_result_itemTpl">{{ if ( image_url != null && image_url != '' ) { }}<span class="rs_rs_avatar"><a href="{{= url }}" aria-label="{{= title.replace( /"/g, '&quot;' ) }}"><img src="{{= image_url }}" /></a></span>{{ } }}
 	<div class="rs_content {{ if ( image_url == null || image_url == '' ) { }}no_image{{ } }}">
 		<a href="{{= url }}"><span class="rs_rs_name">{{= title }}</span></a>
 		{{ if ( sku != null && sku != '' ) { }}<div class="rs_rs_sku"><?php echo esc_js( wc_ps_ict_t__( 'SKU', __('SKU', 'woocommerce-predictive-search' ) ) ); ?>: {{= sku }}</div>{{ } }}

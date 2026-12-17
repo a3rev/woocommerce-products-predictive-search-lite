@@ -1,5 +1,13 @@
 *** Predictive Search for WooCommerce Changelog ***
 
+= 6.2.2 - 2026/12/18 =
+* This maintenance release tightens output escaping in the search results and the checks on the settings form.
+* Hardening - Escape the item title in the link labels of the search dropdown and the results page
+* Hardening - Search results show no description for a password protected product, post or page
+* Hardening - The search box reads its default text from the field itself
+* Hardening - Check the settings form before the search box text and the exclusions are changed
+* Dev note - If your theme overrides the plugin's item.php or search form templates, update the copies from the plugin's templates
+
 = 6.2.1 - 2026/07/02 =
 * Security - Harden database queries used by the search and WPML lookup functions
 * Security - Add capability checks to the sync and exclude-list admin AJAX actions
