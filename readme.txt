@@ -4,7 +4,7 @@ Contributors: a3rev, nguyencongtuan
 Tags: WooCommerce search, Predictive Search, WooCommerce, Live Search, Elementor WooCommerce Search
 Requires at least: 6.0
 Tested up to: 7.1.5
-Stable tag: 6.2.1
+Stable tag: 6.2.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -178,6 +178,15 @@ You can use this plugin only when you have installed the WooCommerce plugin.
 
 == Changelog ==
 
+= 6.2.2 - 2026/12/18 =
+* This maintenance release tightens output escaping in the search results and the checks on the settings form.
+* Hardening - Escape the item title in the link labels of the search dropdown and the results page
+* Hardening - Search results show no description for a password protected product, post or page
+* Tweak - Products set to catalog visibility Shop only or Hidden in WooCommerce are left out of search results
+* Hardening - The search box reads its default text from the field itself
+* Hardening - Check the settings form before the search box text and the exclusions are changed
+* Dev note - If your theme overrides the plugin's item.php or search form templates, update the copies from the plugin's templates
+
 = 6.2.1 - 2026/07/02 =
 * Security - Harden database queries used by the search and WPML lookup functions
 * Security - Add capability checks to the sync and exclude-list admin AJAX actions
@@ -231,6 +240,9 @@ You can use this plugin only when you have installed the WooCommerce plugin.
 The full changelog, back to 1.0.0, is in [changelog.txt](https://plugins.svn.wordpress.org/woocommerce-predictive-search/trunk/changelog.txt).
 
 == Upgrade Notice ==
+
+= 6.2.2 =
+This maintenance release tightens output escaping in the search results and the checks on the settings form.
 
 = 6.2.1 =
 This release includes security hardening for the search and admin AJAX endpoints. Update is strongly recommended.

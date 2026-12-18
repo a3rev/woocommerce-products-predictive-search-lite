@@ -53,8 +53,8 @@ $search_results_page = str_replace( array( 'http:', 'https:' ), '', get_permalin
 				<div class="wc_ps_nav_field">
 					<input type="text" name="rs" class="wc_ps_search_keyword" id="wc_ps_search_keyword_<?php echo esc_attr( $ps_id ); ?>"
 						aria-label="<?php esc_attr_e( 'Keyword Search', 'woocommerce-predictive-search' ); ?>"
-						onblur="if( this.value == '' ){ this.value = '<?php echo esc_js( $ps_args['search_box_text'] ); ?>'; }"
-						onfocus="if( this.value == '<?php echo esc_js( $ps_args['search_box_text'] ); ?>' ){ this.value = ''; }"
+						onblur="if( this.value == '' ){ this.value = this.getAttribute( 'data-ps-default_text' ); }"
+						onfocus="if( this.value == this.getAttribute( 'data-ps-default_text' ) ){ this.value = ''; }"
 						value="<?php echo esc_attr( $ps_args['search_box_text'] ); ?>"
 						data-ps-id="<?php echo esc_attr( $ps_id ); ?>"
 						data-ps-default_text="<?php echo esc_attr( $ps_args['search_box_text'] ); ?>"
