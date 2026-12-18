@@ -83,6 +83,12 @@ class Posts
 			$where                  = array_merge( $where, $exclude_outofstock_sql['where'] );
 		}
 
+		// Leave out products WooCommerce keeps out of search: catalog visibility "Shop only" or "Hidden".
+		$visibility_term_ids = 'product' == $post_type ? wc_get_product_visibility_term_ids() : array();
+		if ( ! empty( $visibility_term_ids['exclude-from-search'] ) ) {
+			$where[] = $wpdb->prepare( " AND NOT EXISTS ( SELECT 1 FROM {$wpdb->term_relationships} AS vtr WHERE vtr.object_id = pp.post_id AND vtr.term_taxonomy_id = %d ) ", $visibility_term_ids['exclude-from-search'] );
+		}
+
 		$id_excluded    = '';
 		if ( ! empty( $items_excluded ) ) {
 			$id_excluded = implode( ',', $items_excluded );

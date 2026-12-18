@@ -182,6 +182,7 @@ You can use this plugin only when you have installed the WooCommerce plugin.
 * This maintenance release tightens output escaping in the search results and the checks on the settings form.
 * Hardening - Escape the item title in the link labels of the search dropdown and the results page
 * Hardening - Search results show no description for a password protected product, post or page
+* Tweak - Products set to catalog visibility Shop only or Hidden in WooCommerce are left out of search results
 * Hardening - The search box reads its default text from the field itself
 * Hardening - Check the settings form before the search box text and the exclusions are changed
 * Dev note - If your theme overrides the plugin's item.php or search form templates, update the copies from the plugin's templates
